@@ -6,6 +6,7 @@
   box-sizing: border-box;
 }
 
+/* This enables smooth scrolling when clicking a link taking us up or down the current page */
 html {
   scroll-behavior: smooth;
 }
